@@ -49,7 +49,7 @@ jobs:
           #bash -c "while true; do ./td -W -p 2222 -P 45 -b /webssh -w ../ -c subhash:${TtyPwd} -t fontSize=16 -t enableSixel=true bash ; done" &>> /tmp/ttyd.log &
           wget https://github.com/SubhashBose/TtyServe/releases/latest/download/ttyserve-linux-amd64 -O ts
           chmod 777 ts
-          bash -c "while true; do ./ts -p 2222 -b /webssh -w ../ -u subhash:${TtyPwd} -F 16 -P=fasle -c bash ; done" &>> /tmp/ttyd.log &
+          bash -c "while true; do ./ts -p 2222 -b /webssh -w ../ -u subhash:${TtyPwd} -F 16 -P=false -c bash ; done" &>> /tmp/ttyd.log &
           
           wget https://github.com/mjpclab/go-http-file-server/releases/download/v1.15.3/ghfs-1.15.3-linux-amd64.zip -O ghfs.zip
           unzip ghfs.zip
