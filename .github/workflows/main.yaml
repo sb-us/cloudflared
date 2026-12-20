@@ -105,7 +105,7 @@ jobs:
           echo -e "${fun}sidereal_time${rst}(${var}Longitude${rst}, ${var}[Date]${rst})     #calculate Sidereal time with date optional"
           echo -e "${num}30.5${uni}DM${rst} to ${uni}Mpc${rst}  OR   ${num}12.5${uni}Mpc${rst} to ${uni}DM${rst}    #Convert between Distance modulus and Mpc"
           echo -e "${fun}DL${rst}(${num}0.02${rst})                             #Luminosity distance from redshift"
-          echo -e "${fun}ExtA_λ${rst}(${num}5000${uni}angstrom${rst}, ${num}1.0${rst}, ${num}3.1${rst})       #CCM Extiction law for given λ (and Av, Rv)"
+          echo -e "${fun}ExtA_λ${rst}(${num}5000${uni}angstrom${rst}, ${num}1.0${rst}, ${num}3.1${rst})       #CCM Extinction law for given λ (and Av, Rv)"
           echo -e "${uni}erg/(s angstrom cm^2)${rst} to ${uni}watt/m^3${rst}    #Unit conversion of results"
           echo -e "${fun}filter${rst}(${var}V${rst},${var}wl${rst})    OR    ${fun}filter${rst}(${var}V${rst},${var}f0${rst})   #Photometric filter database to get λ or zeropt flux"
           echo -e "(${var}x${rst} + ${var}y${rst})/${num}6${rst} /. ${var}x${rst}=${num}5${rst}, ${var}y${rst}=${num}7${rst}                #One-line variable substiution in an expression"
@@ -113,14 +113,14 @@ jobs:
           echo ""
           echo Few tips:
           echo Hit Tab for syntax completion.
-          echo Highlight text to copy and CTRL+SHIFT+V to paste.
+          echo Highlight text to copy, and middle-click or CTRL+SHIFT+V to paste.
           echo -e Use units as needed like ${uni}ergs/s${rst}, ${uni}Mpc${rst}, ${uni}AU${rst}, ${uni}deg${rst}, ${uni}rsun${rst}, ${uni}msun${rst}, etc. e.g, "${num}1.2E42 ${uni}erg/s${rst} * (${num}7${uni}day${rst} ${num}5${uni}h${rst}) to ${uni}Joule${rst}"
           echo -e "Use \"+/-\" to include error. e.g, ${fun}sin${rst}(${num}30${rst}+/-${num}7${rst} ${uni}deg${rst}) = ${num}0.50±0.11${rst}"
           echo -e "Use \"set precision ${num}20${rst}\"              to set result precision."
           echo -e "Use \"set scientific notation ${num}4${rst}\"     to set results in scientific notations."
           echo "Use \"set fractions mixed\"           For mixed fraction representation."
           echo -e "Type \"${fun}list${rst}\" to list all available astrophysics and other special functions."
-          echo -e "Use \"${fun}help${rst} NAME\" or \"${fun}info${rst} NAME\" with a function NAME to get detail help."
+          echo -e "Use \"${fun}help${rst} NAME\" or \"${fun}info${rst} NAME\" with a function NAME to get detailed help."
           echo -e "Use \"${fun}find${rst} PARTIAL_NAME\" to search function, constants, units."
           echo ""
           stty intr undef
